@@ -71,6 +71,8 @@ def rho(n):
 
 
 def sigma(x):
+    if x <= 1:  # sigma(1) = 1; bounds say X >= 2, stay safe anyway
+        return 1
     if x in _cache:
         return _cache[x]
     m, fac = x, {}
